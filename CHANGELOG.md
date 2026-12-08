@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.7.1](https://github.com/MapColonies/maps-playground/compare/v1.7.0...v1.7.1) (2026-12-08)
+
+
+### Bug Fixes
+
+* **helm:** add mclabels labels to the pod template ([#51](https://github.com/MapColonies/maps-playground/issues/51)) ([69e5044](https://github.com/MapColonies/maps-playground/commit/69e5044d35170fc1bf50dfcf4914365af415c1ea))
+
 ## [1.7.0](https://github.com/MapColonies/maps-playground/compare/v1.6.0...v1.7.0) (2026-12-08)
 
 
